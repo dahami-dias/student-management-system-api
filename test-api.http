@@ -1,0 +1,34 @@
+### 1. Create Student (POST)
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{
+    "id": 1,
+    "name": "Dahami",
+    "age": 21,
+    "course": "Information Technology"
+}
+
+
+### 2. Get All Students (GET)
+GET http://localhost:8080/api/students
+
+
+### 3. Get Student By ID (GET)
+GET http://localhost:8080/api/students/1
+
+
+### 4. Update Student (PUT)
+PUT http://localhost:8080/api/students/1
+Content-Type: application/json
+
+{
+    "id": 1,
+    "name": "Dahami updated",
+    "age": 22,
+    "course": "Software Engineering"
+}
+
+
+### 5. Delete Student (DELETE)
+DELETE http://localhost:8080/api/students/1
